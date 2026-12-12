@@ -109,25 +109,7 @@ A multi-source aviation data engineering platform that integrates FAA airport op
 
 ---
 
-<!-- ===================== GITHUB STATS ===================== -->
-## 📊 GitHub Stats
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=prohithreddy455-ux&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prohithreddy455-ux&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
-
-</div>
-
-### 🔥 Streak Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=prohithreddy455-ux&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
 
 <!-- ===================== ACHIEVEMENTS ===================== -->
 ## 🏆 Achievements & Certifications
@@ -137,12 +119,6 @@ A multi-source aviation data engineering platform that integrates FAA airport op
 - 🎓 Oracle AI Database Foundations Associate
 - 🎓 Oracle Cloud Infrastructure (OCI) Foundations Associate
 
----
-
-<!-- ===================== CURRENTLY LEARNING ===================== -->
-## 📚 Currently Learning
-
-- 🧱 Azure Databricks
 
 ---
 
